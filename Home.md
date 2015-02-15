@@ -22,7 +22,7 @@ Please note MacOSX and Linux have note been tested, but should run fine.
 
 ## Modes:
 
-####Count down/up to time:
+####Count down/up to time
 Enter a time or date to count to. Dates in the future will be counted down to, while dates in the past will be counted up to.
 
 Formats supported:
