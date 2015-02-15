@@ -6,17 +6,19 @@ Fell free to add / edit any of the documentation as you see fit.
 
 ## Installation:
 ####Windows
-Download the latest timerclock_vx.x.x_windows.zip from [releases](https://github.com/saferindoors/TimerClock/releases/) and extract the folder to any location, then run timerclock.exe.
+Download the latest timerclock_vX.Y.Z_windows.zip from [releases](https://github.com/saferindoors/TimerClock/releases/) and extract the folder to any location, then run timerclock.exe.
 
 #### MacOSX
 1. Download and install NW.js from http://nwjs.io/ if you don't have it.
-2. Download the latest timerclock_vx.x.x.nw from [releases](https://github.com/saferindoors/TimerClock/releases/).
-3. Drag the timerclock_vx.x.x.nw onto NW.app.
+2. Download the latest timerclock_vX.Y.Z.nw from [releases](https://github.com/saferindoors/TimerClock/releases/).
+3. Drag the timerclock_vX.Y.Z.nw onto NW.app.
 
 #### Linux
 1. Download and install NW.js from http://nwjs.io/ if you don't have it.
-2. Download the latest timerclock_vx.x.x.nw from [releases](https://github.com/saferindoors/TimerClock/releases/).
-3. Run nw /path/to/timerclock_vx.x.x.nw
+2. Download the latest timerclock_vX.Y.Z.nw from [releases](https://github.com/saferindoors/TimerClock/releases/).
+3. Run nw /path/to/timerclock_vX.Y.Z.nw
+
+Please note MacOSX and Linux have note been tested, but should run fine.
 
 ## Modes:
 
