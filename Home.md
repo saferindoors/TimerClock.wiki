@@ -1,5 +1,5 @@
 # Welcome to the TimerClock wiki
-Fell free to add / edit any of the documentation as you see fit.
+Fell free to add / edit the documentation as you see fit.
 
 
 # Basic usage
