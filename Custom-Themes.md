@@ -1,5 +1,3 @@
-#Custom Themes
-
 Custom themes are standard css files similar to the default [display.css](https://github.com/saferindoors/TimerClock/blob/master/css/display.css). You only need to include styles you want to add or modify in your theme. Some basic examples are below.
 
 ##### Change background to red and font to blue:
