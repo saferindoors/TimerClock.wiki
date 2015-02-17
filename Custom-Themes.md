@@ -20,4 +20,8 @@ Custom themes are standard css files similar to the default [display.css](https:
     }
 
 
-The main feature has 3 font sizes defined by the classes `f_short`, `f_med` and `f_long`; use these to adjust the font size for different length text, especially if you use a custom font.
+The main feature has 3 font sizes defined by the classes [`f_short`][2], [`f_med`][1] and [`f_long`][1]; use these to adjust the font size for different length text, especially if you use a custom font.
+
+[0]: https://github.com/saferindoors/TimerClock/blob/master/css/display.css#L47
+[1]: https://github.com/saferindoors/TimerClock/blob/master/css/display.css#L50
+[2]: https://github.com/saferindoors/TimerClock/blob/master/css/display.css#L53
