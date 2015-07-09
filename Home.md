@@ -13,12 +13,15 @@ Download the latest timerclock_vX.Y.Z_windows.zip from [releases](https://github
 2. Download the latest timerclock_vX.Y.Z.nw from [releases](https://github.com/saferindoors/TimerClock/releases/).
 3. Drag the timerclock_vX.Y.Z.nw onto NW.app.
 
+Please note MacOSX has not been tested, but should run fine.
+
+
 #### Linux
 1. Download and install NW.js from http://nwjs.io/ if you don't have it.
 2. Download the latest timerclock_vX.Y.Z.nw from [releases](https://github.com/saferindoors/TimerClock/releases/).
 3. Run nw /path/to/timerclock_vX.Y.Z.nw
 
-Please note MacOSX and Linux have note been tested, but should run fine.
+Linux tested on Ubuntu 15.04
 
 ## Modes:
 
